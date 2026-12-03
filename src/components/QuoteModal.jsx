@@ -149,7 +149,7 @@ export default function QuoteModal({ isOpen, onClose }) {
             {/* CALCULATOR TAB */}
             {activeTab === 'calculator' && (
               <div className="space-y-6">
-                <div className="bg-amber-50/60 p-4 rounded-xl border border-brand-gold/30 text-xs text-brand-goldInk flex items-start gap-3">
+                <div className="bg-brand-goldTint/70 p-4 rounded-xl border border-brand-gold/30 text-xs text-brand-goldInk flex items-start gap-3">
                   <Calculator className="w-5 h-5 flex-shrink-0 text-brand-gold mt-0.5" />
                   <div>
                     <p className="font-semibold text-brand-navy mb-1">Wall Masonry Quantity Estimator</p>
@@ -338,7 +338,7 @@ export default function QuoteModal({ isOpen, onClose }) {
                           type="text"
                           value={formData.location}
                           onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-                          placeholder="e.g. Pune, Beed, Chhatrapati Sambhajinagar"
+                          placeholder="e.g. Chandrapur, Ballarpur, Warora, Gadchiroli"
                           className={`w-full px-3.5 py-2.5 rounded-lg border text-sm transition-colors focus:outline-none ${
                             errors.location ? 'border-red-400 bg-red-50/50' : 'border-brand-line focus:border-brand-gold'
                           }`}

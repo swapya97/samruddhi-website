@@ -4,11 +4,12 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { 
   ArrowRight, ShieldCheck, Factory, Award, CheckCircle, 
   Ruler, Gauge, Droplet, Eye, Truck, Zap, Building2, 
-  Phone, MessageSquare, Layers, ChevronRight, Sparkles 
+  Phone, MessageSquare, ChevronRight, Sparkles 
 } from 'lucide-react';
 import SectionHeading from '../components/SectionHeading';
 import AnimatedCounter from '../components/AnimatedCounter';
 import FlyingBricksCanvas from '../components/FlyingBricksCanvas';
+import SEOHead from '../components/SEOHead';
 import { businessConfig } from '../data/businessInfo';
 
 export default function Home({ onOpenQuote }) {
@@ -23,8 +24,8 @@ export default function Home({ onOpenQuote }) {
       tag: '01 INTAKE',
       number: '01',
       kicker: 'STAGE 01 · RAW INTAKE & MINERAL GRADING',
-      titleLine1: 'Building Strong Foundations',
-      titleLine2: 'With Quality Fly Ash Bricks',
+      titleLine1: 'High-Strength Fly Ash Bricks',
+      titleLine2: 'In Chandrapur District',
       subtitle: 'Samruddhi Enterprises transforms certified thermal pozzolana, high-grade Ordinary Portland Cement, and quarry stone dust into high-density structural masonry units.',
       cardBadge: 'PLANNED 30,000 / DAY',
       cardMetricTitle: 'Raw Mineral Intake',
@@ -131,6 +132,12 @@ export default function Home({ onOpenQuote }) {
 
   return (
     <div>
+      <SEOHead
+        path="/"
+        title="Samruddhi Enterprises | Fly Ash Bricks Manufacturer in Chandrapur District"
+        description="High-strength, machine-moulded Fly Ash Bricks from Plot No. B-1, MIDC, Chandrapur. Direct bulk supply across Chandrapur District: Ballarpur, Warora, Bhadravati, Rajura, Mul, Bramhapuri & Chimur."
+        keywords="Fly Ash Bricks Chandrapur, Fly Ash Bricks Manufacturer in Chandrapur District, MIDC Chandrapur Bricks, Fly Ash Bricks Ballarpur, Fly Ash Bricks Warora, Fly Ash Bricks Bhadravati, Fly Ash Bricks Rajura"
+      />
       {/* ========================================================
           1. HERO SECTION (Finnect Scrollytelling Track + Flying Bricks)
           ======================================================== */}
@@ -148,11 +155,11 @@ export default function Home({ onOpenQuote }) {
             className="absolute inset-0 w-full h-full object-cover object-center z-0"
           />
 
-          {/* Triistic-Style Dark Gradient Wash (darker on left for typography readability, clear on right to see factory) */}
+          {/* Triistic-Style Dark Charcoal Gradient Wash (darker on left for typography readability, clear on right to see factory) */}
           <div 
             className="absolute inset-0 z-[1] pointer-events-none"
             style={{
-              background: 'linear-gradient(90deg, rgba(3, 17, 58, 0.94) 0%, rgba(3, 17, 58, 0.86) 45%, rgba(3, 17, 58, 0.48) 75%, rgba(3, 17, 58, 0.25) 100%)'
+              background: 'linear-gradient(90deg, rgba(19, 23, 26, 0.94) 0%, rgba(19, 23, 26, 0.86) 45%, rgba(19, 23, 26, 0.52) 75%, rgba(19, 23, 26, 0.28) 100%)'
             }}
           />
 
@@ -187,7 +194,7 @@ export default function Home({ onOpenQuote }) {
                     <span 
                       className={`w-3.5 h-3.5 rounded-full border-2 transition-all flex items-center justify-center ${
                         isActive 
-                          ? 'border-brand-gold bg-brand-gold shadow-[0_0_14px_#ebad21]' 
+                          ? 'border-brand-gold bg-brand-gold shadow-[0_0_14px_#56b81c]' 
                           : 'border-slate-400 bg-brand-navy group-hover:border-white'
                       }`}
                     >
@@ -283,11 +290,15 @@ export default function Home({ onOpenQuote }) {
             {/* HERO LOGO EMBLEM CARD (Triistic Signature Floating Card with Live Stage Sync) */}
             <div className="lg:col-span-5 flex justify-center">
               <div 
-                className="w-full max-w-[340px] sm:max-w-[360px] bg-white rounded-2xl p-5 sm:p-6 text-center relative z-10 transition-all duration-300 shadow-[0_0_0_6px_rgba(255,255,255,0.15),0_0_0_9px_rgba(235,173,33,0.85),0_25px_60px_rgba(3,17,58,0.55)]"
+                className="w-full max-w-[340px] sm:max-w-[360px] bg-white rounded-2xl p-5 sm:p-6 text-center relative z-10 transition-all duration-300 shadow-[0_0_0_6px_rgba(255,255,255,0.15),0_0_0_9px_rgba(86,184,28,0.85),0_25px_60px_rgba(19,23,26,0.55)]"
               >
                 {/* Brand Logo Symbol */}
-                <div className="w-13 h-13 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br from-brand-gold to-brand-goldHover mx-auto flex items-center justify-center shadow-md mb-2.5">
-                  <Layers className="w-7 h-7 sm:w-9 sm:h-9 text-brand-navy" />
+                <div className="w-44 sm:w-52 h-28 sm:h-32 mx-auto flex items-center justify-center mb-1.5 overflow-hidden">
+                  <img
+                    src="/images/logo2.png"
+                    alt="Samruddhi Enterprises - Fly Ash Bricks Logo"
+                    className="w-full h-full object-contain"
+                  />
                 </div>
 
                 {/* Company Name */}
@@ -308,7 +319,7 @@ export default function Home({ onOpenQuote }) {
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, scale: 0.9 }}
                     transition={{ duration: 0.3 }}
-                    className="inline-block px-3 py-0.5 rounded-full bg-amber-50 text-brand-goldInk border border-brand-gold/40 text-[10px] font-mono font-bold uppercase mb-2.5"
+                    className="inline-block px-3 py-0.5 rounded-full bg-brand-goldTint text-brand-goldInk border border-brand-gold/40 text-[10px] font-mono font-bold uppercase mb-2.5"
                   >
                     {currentStation.cardBadge}
                   </motion.div>
@@ -396,7 +407,7 @@ export default function Home({ onOpenQuote }) {
               <div className="about-frame max-w-md mx-auto">
                 <div className="relative rounded-2xl overflow-hidden shadow-premium border border-brand-line">
                   <img
-                    src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+                    src="/images/village-bricks-closeup.jpg"
                     alt="Brick Manufacturing Facility"
                     className="w-full h-96 object-cover"
                   />
@@ -550,25 +561,26 @@ export default function Home({ onOpenQuote }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
                 transition={{ duration: 0.6 }}
-                className="bg-brand-lightBg rounded-2xl border border-brand-line overflow-hidden shadow-card hover:shadow-premium transition-all flex flex-col justify-between group"
+                className="bg-white rounded-2xl border border-brand-line hover:border-brand-gold/60 overflow-hidden shadow-card hover:shadow-premium transition-all flex flex-col justify-between group"
               >
                 <div>
-                  <div className="relative h-64 overflow-hidden">
+                  <div className="relative h-64 overflow-hidden bg-brand-navyDeep">
                     <img
                       src={prod.image}
                       alt={prod.name}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     />
-                    <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-navy/90 text-brand-gold font-mono text-xs font-bold backdrop-blur-sm border border-brand-gold/30">
+                    <div className="absolute inset-0 bg-gradient-to-t from-brand-navyDeep/70 via-transparent to-brand-navyDeep/30 pointer-events-none" />
+                    <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-navyDeep/90 text-brand-gold font-mono text-xs font-bold backdrop-blur-sm border border-brand-gold/40">
                       Dimensions: {prod.sizeInches}
                     </div>
-                    <div className="absolute bottom-4 right-4 px-3 py-1 rounded bg-white text-brand-navy font-mono text-xs font-semibold shadow">
+                    <div className="absolute bottom-4 right-4 px-3 py-1 rounded bg-brand-navyDeep/90 text-white font-mono text-xs font-semibold shadow border border-white/15 backdrop-blur-sm">
                       {prod.sizeMm}
                     </div>
                   </div>
 
                   <div className="p-8">
-                    <div className="text-xs font-mono text-brand-goldInk uppercase tracking-wider mb-2">
+                    <div className="inline-block px-2.5 py-1 rounded-md bg-brand-goldTint text-brand-goldInk text-[11px] font-mono font-bold uppercase tracking-wider mb-3 border border-brand-gold/25">
                       Load Bearing Construction Grade
                     </div>
                     <h3 className="text-2xl font-bold text-brand-navy font-display mb-3">
@@ -578,7 +590,7 @@ export default function Home({ onOpenQuote }) {
                       {prod.bestFor}
                     </p>
 
-                    <div className="grid grid-cols-2 gap-3 p-4 rounded-xl bg-white border border-brand-line mb-6 text-xs">
+                    <div className="grid grid-cols-2 gap-3 p-4 rounded-xl bg-brand-goldTint/40 border border-brand-gold/25 mb-6 text-xs">
                       <div>
                         <span className="block text-brand-muted">Compressive Strength</span>
                         <strong className="text-brand-navy font-mono">{prod.compressiveStrength}</strong>
@@ -617,7 +629,7 @@ export default function Home({ onOpenQuote }) {
                   </button>
                   <Link
                     to="/products"
-                    className="py-3 px-5 rounded-xl border border-brand-line hover:border-brand-navy text-brand-navy font-semibold text-sm transition-all"
+                    className="py-3 px-5 rounded-xl bg-brand-navy hover:bg-brand-navyCard text-white font-semibold text-sm transition-all"
                   >
                     Details
                   </Link>
@@ -895,26 +907,26 @@ export default function Home({ onOpenQuote }) {
       {/* ========================================================
           9. CALL TO ACTION (CTA)
           ======================================================== */}
-      <section className="py-20 bg-brand-navyDeep text-white relative overflow-hidden">
+      <section className="py-20 bg-gradient-to-b from-white via-brand-goldTint/40 to-brand-goldTint/65 border-t border-brand-line text-brand-navy relative overflow-hidden">
         <div className="absolute top-0 right-0 w-96 h-96 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none" />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-gold/15 text-brand-gold border border-brand-gold/30 text-xs font-mono uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-brand-goldInk border border-brand-gold/40 shadow-sm text-xs font-mono font-bold uppercase tracking-wider">
+            <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
             <span>Ready for Immediate Supply</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display text-white tracking-tight leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display text-brand-navy tracking-tight leading-tight">
             Planning Your Next Construction Project<span className="dot">?</span>
           </h2>
 
-          <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto font-light leading-relaxed">
+          <p className="text-base sm:text-lg text-brand-text max-w-2xl mx-auto font-light leading-relaxed">
             Connect with Samruddhi Enterprises for quality Fly Ash Bricks and reliable supply tailored to your engineering and delivery schedule.
           </p>
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
               onClick={onOpenQuote}
-              className="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm tracking-wide shadow-xl hover:shadow-brand-gold/25 transition-all flex items-center justify-center gap-2 uppercase"
+              className="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm tracking-wide shadow-md hover:shadow-premium-hover transition-all flex items-center justify-center gap-2 uppercase"
             >
               <span>Request a Quote</span>
               <ArrowRight className="w-4 h-4" />
@@ -922,7 +934,7 @@ export default function Home({ onOpenQuote }) {
 
             <Link
               to="/contact"
-              className="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/20 font-semibold text-sm transition-all flex items-center justify-center gap-2 uppercase"
+              className="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-navy hover:bg-brand-navyCard text-white font-semibold text-sm shadow-sm transition-all flex items-center justify-center gap-2 uppercase"
             >
               <span>Contact Us</span>
             </Link>

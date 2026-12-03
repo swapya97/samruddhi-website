@@ -21,19 +21,20 @@ export const businessConfig = {
     co2ReductionNote: "Compared to conventional kiln-fired clay bricks",
   },
 
-  // Contact Information (Configurable placeholders)
+  // Contact Information
   contact: {
-    location: "Industrial Manufacturing Zone, Maharashtra, India",
-    addressFull: "[Factory Address / Plot No., Industrial Area, City, State - PIN Code, India]",
-    phonePrimary: "+91 98XXX XXXXX",
-    phoneSecondary: "+91 94XXX XXXXX",
-    whatsappNumber: "919800000000",
-    whatsappDisplay: "+91 98XXX XXXXX (WhatsApp Desk)",
+    location: "Plot No. B-1, MIDC, Chandrapur, Maharashtra",
+    addressFull: "Plot No. B-1, MIDC, Chandrapur, Maharashtra, India",
+    phonePrimary: "+91 96378 69850",
+    phoneSecondary: "+91 92264 41562",
+    phoneTertiary: "+91 91757 83542",
+    whatsappNumber: "919637869850",
+    whatsappDisplay: "+91 96378 69850 (WhatsApp Desk)",
     email: "contact@samruddhibricks.in",
     salesEmail: "sales@samruddhibricks.in",
     workingHours: "Monday – Saturday: 8:00 AM – 7:00 PM (IST)",
     dispatchHours: "24/7 Scheduled Fleet Dispatch",
-    googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.2613173278896!2d73.914110!3d18.562744!2m3!1f0!2f0!3f0!3m2!1i1024!2f768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMzJzQ1LjkiTiA3M8KwNTQnNTAuOCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin",
+    googleMapsEmbedUrl: "https://www.google.com/maps?q=Plot+No.+B-1,+MIDC,+Chandrapur,+Maharashtra&output=embed",
     gstinNote: "GST Registered Enterprise [GSTIN subject to formal business confirmation]"
   },
 
@@ -82,7 +83,7 @@ export const businessConfig = {
       subtitle: "Material Sourcing & Laboratory Verification",
       description: "Rigorous intake testing of Fly Ash, Cement, and Stone Dust for moisture level, sieve gradation, and chemical purity prior to silo storage.",
       keyPoints: ["Weighbridge calibrated intake", "Moisture & silt content test", "Automated silo storage"],
-      image: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80"
+      image: "/images/village-raw-materials.jpg"
     },
     {
       step: 2,
@@ -91,7 +92,7 @@ export const businessConfig = {
       subtitle: "Computerized Recipe Proportioning (BOM)",
       description: "Automated pan-mixer blending combining controlled quantities of pozzolana, cementitious binders, and stone aggregate with calibrated water ratios.",
       keyPoints: ["Automated load-cell batching", "High-shear intensive mixing", "Even binder dispersion"],
-      image: "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80"
+      image: "/images/village-batching-mixer.jpg"
     },
     {
       step: 3,
@@ -100,7 +101,7 @@ export const businessConfig = {
       subtitle: "Uniform Compaction & Edge Definition",
       description: "Heavy-duty hydraulic press applying multi-ton compaction force to eliminate micro-voids, producing uniform density and razor-sharp arrises.",
       keyPoints: ["High tonnage hydraulic compression", "Zero honeycomb structural matrix", "Exact dimensional stability"],
-      image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+      image: "/images/plant-setup.jpg"
     },
     {
       step: 4,
@@ -109,7 +110,7 @@ export const businessConfig = {
       subtitle: "Immediate Green-State & Batch Verification",
       description: "Each production shift undergoes strict dimension checks, green strength validation, and surface inspection before shifting to curing bays.",
       keyPoints: ["Digital caliper tolerance testing", "Shift-wise batch codification", "Immediate defective cull"],
-      image: "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80"
+      image: "/images/village-bricks-closeup.jpg"
     },
     {
       step: 5,
@@ -118,7 +119,7 @@ export const businessConfig = {
       subtitle: "Hydration Optimization for Peak Strength",
       description: "Bricks are cured systematically under scheduled water sprinkling or misting for 14 to 21 days to attain designated compressive strength.",
       keyPoints: ["14-21 day monitored hydration", "Even moisture retention", "Long-term strength development"],
-      image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80"
+      image: "/images/village-curing-yard.jpg"
     },
     {
       step: 6,
@@ -127,7 +128,7 @@ export const businessConfig = {
       subtitle: "Organized Yard Management & Safe Logistics",
       description: "Fully cured, QC-approved bricks are stacked on pallets, cataloged in finished goods inventory, and loaded with mechanical handling for site transit.",
       keyPoints: ["Palletized breakage-free transit", "E-way bill & dispatch documentation", "Reliable fleet transport"],
-      image: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80"
+      image: "/images/village-dispatch-truck.jpg"
     }
   ],
 
@@ -223,7 +224,7 @@ export const businessConfig = {
         "Low thermal conductivity improves room cooling efficiency",
         "Free from efflorescence and salt leaching"
       ],
-      image: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80",
+      image: "/images/village-bricks-closeup.jpg",
       featured: true
     },
     {
@@ -242,7 +243,7 @@ export const businessConfig = {
         "Enhanced structural stability for perimeter boundary walls",
         "Consistent factory finish requires minimal joint work"
       ],
-      image: "https://images.unsplash.com/photo-1584463699042-3375836a6e2e?auto=format&fit=crop&w=800&q=80",
+      image: "/images/brick-construction.jpg",
       featured: true
     },
     {
@@ -261,7 +262,7 @@ export const businessConfig = {
         "Volume batch discounts for developer projects",
         "Continuous quality testing per delivery shift"
       ],
-      image: "https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=800&q=80",
+      image: "/images/plant-setup.jpg",
       featured: false
     }
   ],
@@ -271,31 +272,31 @@ export const businessConfig = {
     {
       title: "Residential Construction",
       desc: "Ideal for external and partition walls in independent bungalows, row houses, and residential apartment towers, giving smooth plaster surfaces.",
-      image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80",
+      image: "/images/brick-construction.jpg",
       tag: "Residential"
     },
     {
       title: "Commercial & Office Buildings",
       desc: "Delivers rapid construction cycles, high acoustic insulation, and thermal efficiency for IT parks, shopping plazas, and institutional facilities.",
-      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      image: "/images/village-bricks-closeup.jpg",
       tag: "Commercial"
     },
     {
       title: "Industrial Plants & Warehouses",
       desc: "Engineered durability and chemical resistance for industrial shed perimeter walls, godowns, sub-stations, and logistics hubs.",
-      image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+      image: "/images/plant-setup.jpg",
       tag: "Industrial"
     },
     {
       title: "Boundary & Compound Walls",
       desc: "Superior weather resistance against monsoon rains and soil moisture, providing durable and cost-effective perimeter protection.",
-      image: "https://images.unsplash.com/photo-1584463699042-3375836a6e2e?auto=format&fit=crop&w=800&q=80",
+      image: "/images/brick-construction.jpg",
       tag: "Infrastructure"
     },
     {
       title: "Institutional & Public Projects",
       desc: "Certified green materials suitable for government infrastructure, educational complexes, hospitals, and civil structures.",
-      image: "https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=800&q=80",
+      image: "/images/village-dispatch-truck.jpg",
       tag: "Public Works"
     }
   ],

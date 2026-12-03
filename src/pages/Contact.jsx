@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
+import SEOHead from '../components/SEOHead';
 import { businessConfig } from '../data/businessInfo';
 
 export default function Contact() {
@@ -54,14 +55,20 @@ export default function Contact() {
 
   return (
     <div className="overflow-hidden">
+      <SEOHead
+        path="/contact"
+        title="Contact & Bulk Order | Samruddhi Enterprises MIDC Chandrapur"
+        description="Order Fly Ash Bricks directly from Plot No. B-1, MIDC, Chandrapur. Call +91 96378 69850, +91 92264 41562, +91 91757 83542 for delivery across Chandrapur District."
+        keywords="Contact Samruddhi Enterprises Chandrapur, Fly Ash Bricks Dealer Chandrapur District, Fly Ash Bricks Bulk Order Ballarpur Warora Bhadravati"
+      />
       {/* 1. HERO */}
       <PageHero
         kicker="Commercial Inquiries"
-        title="Contact Samruddhi Enterprises"
+        title="Contact Samruddhi Enterprises, Chandrapur"
         subtitle="Get in touch with our factory dispatch and technical sales desk for bulk pricing, test certificates, and scheduled jobsite deliveries across India."
         breadcrumb={[{ label: 'Contact Us' }]}
         highlightWord="Contact"
-        bgImage="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1600&q=80"
+        bgImage="/images/village-dispatch-truck.jpg"
       />
 
       {/* 2. CONTACT DETAILS + INQUIRY FORM */}
@@ -92,13 +99,27 @@ export default function Contact() {
                   </div>
                   <div>
                     <span className="text-xs font-mono uppercase text-brand-muted block">Direct Plant Phone</span>
-                    <a
-                      href={`tel:${businessConfig.contact.phonePrimary}`}
-                      className="text-base font-bold text-brand-navy hover:text-brand-gold transition-colors font-mono"
-                    >
-                      {businessConfig.contact.phonePrimary}
-                    </a>
-                    <span className="block text-xs text-brand-muted mt-0.5">
+                    <div className="flex flex-col gap-0.5 mt-0.5">
+                      <a
+                        href={`tel:${businessConfig.contact.phonePrimary}`}
+                        className="text-base font-bold text-brand-navy hover:text-brand-gold transition-colors font-mono"
+                      >
+                        {businessConfig.contact.phonePrimary}
+                      </a>
+                      <a
+                        href={`tel:${businessConfig.contact.phoneSecondary}`}
+                        className="text-sm font-semibold text-brand-navy hover:text-brand-gold transition-colors font-mono"
+                      >
+                        {businessConfig.contact.phoneSecondary}
+                      </a>
+                      <a
+                        href={`tel:${businessConfig.contact.phoneTertiary}`}
+                        className="text-sm font-semibold text-brand-navy hover:text-brand-gold transition-colors font-mono"
+                      >
+                        {businessConfig.contact.phoneTertiary}
+                      </a>
+                    </div>
+                    <span className="block text-xs text-brand-muted mt-1">
                       Mon–Sat: 8:00 AM – 7:00 PM (IST)
                     </span>
                   </div>
@@ -291,7 +312,7 @@ export default function Contact() {
                           type="text"
                           value={formData.projectLocation}
                           onChange={(e) => setFormData({ ...formData, projectLocation: e.target.value })}
-                          placeholder="e.g. Pune, Beed, Chhatrapati Sambhajinagar"
+                          placeholder="e.g. Chandrapur, Ballarpur, Warora, Gadchiroli"
                           className="w-full px-4 py-3 rounded-xl border border-brand-line text-sm focus:border-brand-gold focus:outline-none"
                         />
                       </div>
@@ -369,7 +390,7 @@ export default function Contact() {
                 <h4 className="text-lg font-bold font-display">Factory Plant & Material Yard Location</h4>
               </div>
               <span className="text-xs font-mono text-slate-300">
-                Maharashtra, India • Calibrated Weighbridge On-Site
+                Plot No. B-1, MIDC, Chandrapur • Calibrated Weighbridge On-Site
               </span>
             </div>
 
@@ -377,7 +398,7 @@ export default function Contact() {
             <div className="w-full h-80 sm:h-96 relative bg-slate-200">
               <iframe
                 title="Samruddhi Enterprises Factory Location"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.2613173278896!2d73.914110!3d18.562744!2m3!1f0!2f0!3f0!3m2!1i1024!2f768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMzJzQ1LjkiTiA3M8KwNTQnNTAuOCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+                src={businessConfig.contact.googleMapsEmbedUrl}
                 className="w-full h-full border-0"
                 loading="lazy"
                 allowFullScreen

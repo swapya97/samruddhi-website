@@ -84,7 +84,7 @@ export default function FlyingBricksCanvas({ scrollProgress = 0 }) {
         rotSpeedZ: (Math.random() - 0.5) * 0.012,
         scale: 0.7 + Math.random() * 0.65,
         // Fly Ash Brick color tones (slate gray with occasional warm amber)
-        colorBase: i % 6 === 0 ? [235, 173, 33] : [160, 166, 175]
+        colorBase: i % 6 === 0 ? [86, 184, 28] : [160, 166, 175]
       });
     }
 

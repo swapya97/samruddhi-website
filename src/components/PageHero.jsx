@@ -9,16 +9,16 @@ export default function PageHero({
   subtitle,
   breadcrumb = [],
   highlightWord = "",
-  bgImage = "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=1600&q=80"
+  bgImage = "/images/plant-setup.jpg"
 }) {
   return (
     <div className="relative pt-44 pb-20 md:pt-56 md:pb-28 overflow-hidden bg-brand-navyDeep">
       {/* Background with Dark Overlay and Finnect-style Grid */}
       <div
-        className="absolute inset-0 bg-cover bg-center opacity-20 transform scale-105 transition-transform duration-1000"
+        className="absolute inset-0 bg-cover bg-center opacity-60 transform scale-105 transition-transform duration-1000"
         style={{ backgroundImage: `url(${bgImage})` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-brand-navy/95 via-brand-navy/90 to-brand-navyDeep" />
+      <div className="absolute inset-0 bg-gradient-to-r from-brand-navyDeep/95 via-brand-navy/75 to-brand-navyDeep/40" />
       <div className="absolute inset-0 bg-grid-pattern-dark opacity-30 pointer-events-none" />
 
       {/* Decorative Gold Glow Mesh */}

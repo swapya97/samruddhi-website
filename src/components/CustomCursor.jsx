@@ -69,8 +69,8 @@ export default function CustomCursor() {
           top: `${position.y}px`,
           width: isHovering ? '56px' : '36px',
           height: isHovering ? '56px' : '36px',
-          borderColor: isHovering ? 'rgba(235, 173, 33, 0.9)' : 'rgba(235, 173, 33, 0.45)',
-          backgroundColor: isHovering ? 'rgba(235, 173, 33, 0.08)' : 'transparent',
+          borderColor: isHovering ? 'rgba(86, 184, 28, 0.9)' : 'rgba(86, 184, 28, 0.45)',
+          backgroundColor: isHovering ? 'rgba(86, 184, 28, 0.08)' : 'transparent',
           opacity: isVisible ? 1 : 0,
         }}
       />

@@ -8,19 +8,26 @@ import {
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
 import AnimatedCounter from '../components/AnimatedCounter';
+import SEOHead from '../components/SEOHead';
 import { businessConfig } from '../data/businessInfo';
 
 export default function About({ onOpenQuote }) {
   return (
     <div className="overflow-hidden">
+      <SEOHead
+        path="/about"
+        title="About Samruddhi Enterprises | Fly Ash Bricks Plant in Chandrapur District"
+        description="Learn about Samruddhi Enterprises at Plot No. B-1, MIDC, Chandrapur — manufacturing eco-friendly, high-strength Fly Ash Bricks for Chandrapur District."
+        keywords="About Samruddhi Enterprises, Fly Ash Brick Factory Chandrapur District, MIDC Chandrapur Manufacturer"
+      />
       {/* 1. CINEMATIC HERO */}
       <PageHero
         kicker="Company Profile"
-        title="About Samruddhi Enterprises"
+        title="About Samruddhi Enterprises, Chandrapur"
         subtitle="Dedicated to manufacturing precision-engineered Fly Ash Bricks that empower durable, uniform, and sustainable masonry construction."
         breadcrumb={[{ label: 'About Us' }]}
         highlightWord="Samruddhi Enterprises"
-        bgImage="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1600&q=80"
+        bgImage="/images/plant-setup.jpg"
       />
 
       {/* 2. BUSINESS OVERVIEW (2-Column Industrial Presentation) */}
@@ -72,7 +79,7 @@ export default function About({ onOpenQuote }) {
               <div className="about-frame max-w-lg mx-auto">
                 <div className="relative rounded-2xl overflow-hidden shadow-premium border border-brand-line">
                   <img
-                    src="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=1000&q=80"
+                    src="/images/village-curing-yard.jpg"
                     alt="Stack of Quality Fly Ash Bricks"
                     className="w-full h-[420px] object-cover"
                   />
@@ -251,7 +258,7 @@ export default function About({ onOpenQuote }) {
                     <span className="text-brand-gold font-bold">50,000 – 1,00,000+ Bricks / Day</span>
                   </div>
                   <div className="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
-                    <div className="w-full h-full bg-gradient-to-r from-brand-gold via-brand-goldHover to-amber-300 rounded-full opacity-80" />
+                    <div className="w-full h-full bg-gradient-to-r from-brand-gold via-brand-goldHover to-lime-300 rounded-full opacity-80" />
                   </div>
                 </div>
               </div>

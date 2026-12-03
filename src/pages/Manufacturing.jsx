@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
+import SEOHead from '../components/SEOHead';
 import { businessConfig } from '../data/businessInfo';
 
 export default function Manufacturing({ onOpenQuote }) {
@@ -29,7 +30,7 @@ export default function Manufacturing({ onOpenQuote }) {
         "Sieve gradation test to confirm particle size under 4 mm",
         "Moisture percentage estimation for water-cement balancing"
       ],
-      image: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1000&q=80"
+      image: "/images/village-raw-materials.jpg"
     },
     {
       step: 2,
@@ -42,7 +43,7 @@ export default function Manufacturing({ onOpenQuote }) {
         "Uniform distribution of cement paste across fly ash grains",
         "Optimum water-cement ratio for peak compaction density"
       ],
-      image: "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80"
+      image: "/images/village-batching-mixer.jpg"
     },
     {
       step: 3,
@@ -55,7 +56,7 @@ export default function Manufacturing({ onOpenQuote }) {
         "Zero honeycombing or structural air cavities",
         "Sharp 90-degree edges and flush rectangular faces"
       ],
-      image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80"
+      image: "/images/plant-setup.jpg"
     },
     {
       step: 4,
@@ -68,7 +69,7 @@ export default function Manufacturing({ onOpenQuote }) {
         "Visual check for surface hairline fissures",
         "Immediate rejection protocol preventing defective curing"
       ],
-      image: "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1000&q=80"
+      image: "/images/village-bricks-closeup.jpg"
     },
     {
       step: 5,
@@ -81,7 +82,7 @@ export default function Manufacturing({ onOpenQuote }) {
         "Monitored moisture retention prevents thermal shock",
         "Ensures classified compressive strength (7.5 to 10+ N/mm²)"
       ],
-      image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1000&q=80"
+      image: "/images/village-curing-yard.jpg"
     },
     {
       step: 6,
@@ -94,7 +95,7 @@ export default function Manufacturing({ onOpenQuote }) {
         "Batch traceability linking raw materials to production date",
         "Safe forklift handling onto commercial transport trucks"
       ],
-      image: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=1000&q=80"
+      image: "/images/village-bricks-closeup.jpg"
     },
     {
       step: 7,
@@ -107,20 +108,26 @@ export default function Manufacturing({ onOpenQuote }) {
         "Secured transit ensuring less than 2% breakage",
         "Flexible 24/7 dispatch scheduling according to pour timings"
       ],
-      image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80"
+      image: "/images/village-dispatch-truck.jpg"
     }
   ];
 
   return (
     <div className="overflow-hidden">
+      <SEOHead
+        path="/manufacturing-process"
+        title="Fly Ash Brick Manufacturing Process | Samruddhi Enterprises Chandrapur"
+        description="Inside our 7-stage hydraulic-pressed Fly Ash Brick manufacturing workflow at Plot No. B-1, MIDC, Chandrapur — serving builders across Chandrapur District."
+        keywords="Fly Ash Brick Manufacturing Process Chandrapur, Hydraulic Brick Machine MIDC Chandrapur, Fly Ash Brick Curing Chandrapur District"
+      />
       {/* 1. HERO */}
       <PageHero
         kicker="Manufacturing Technology"
-        title="Manufacturing Process & Workflow"
+        title="Brick Manufacturing in MIDC Chandrapur"
         subtitle="A transparent, step-by-step look into how Samruddhi Enterprises transforms thermal pozzolana and mineral aggregates into high-strength Fly Ash Bricks."
         breadcrumb={[{ label: 'Manufacturing Process' }]}
-        highlightWord="Manufacturing Process"
-        bgImage="https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=80"
+        highlightWord="MIDC Chandrapur"
+        bgImage="/images/village-batching-mixer.jpg"
       />
 
       {/* 2. RAW MATERIALS SECTION */}
@@ -193,11 +200,11 @@ export default function Manufacturing({ onOpenQuote }) {
                         alt={item.title}
                         className="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
                       />
-                      <div className="absolute top-4 left-4 w-12 h-12 rounded-xl bg-brand-navy text-brand-gold font-mono font-black flex items-center justify-center text-base shadow-lg border border-brand-gold/30">
+                      <div className="absolute top-4 left-4 w-12 h-12 rounded-xl bg-brand-navy text-white font-mono font-black flex items-center justify-center text-base shadow-lg border border-brand-gold/50">
                         {item.number}
                       </div>
-                      <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-brand-navyDeep/90 via-transparent to-transparent p-5 text-white">
-                        <span className="text-xs font-mono text-brand-gold uppercase">{item.subtitle}</span>
+                      <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-brand-navyDeep/95 via-brand-navyDeep/50 to-transparent p-5 text-white">
+                        <span className="text-xs font-mono text-white font-semibold tracking-wide uppercase drop-shadow">{item.subtitle}</span>
                       </div>
                     </div>
                   </div>

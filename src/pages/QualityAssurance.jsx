@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
+import SEOHead from '../components/SEOHead';
 import { businessConfig } from '../data/businessInfo';
 
 export default function QualityAssurance({ onOpenQuote }) {
@@ -51,14 +52,20 @@ export default function QualityAssurance({ onOpenQuote }) {
 
   return (
     <div className="overflow-hidden">
+      <SEOHead
+        path="/quality-assurance"
+        title="Quality Assurance & IS:12894 Testing | Samruddhi Bricks Chandrapur"
+        description="Compressive strength (7.5 to 12.5+ N/mm2), water absorption, and ±1.5 mm dimensional tolerance testing at Samruddhi Enterprises, MIDC Chandrapur."
+        keywords="Fly Ash Brick Quality Testing Chandrapur, IS 12894 Fly Ash Bricks Chandrapur District, Compressive Strength Fly Ash Bricks"
+      />
       {/* 1. HERO */}
       <PageHero
         kicker="Structural Reliability"
-        title="Quality Assurance & Batch Testing"
+        title="Quality Testing in Chandrapur District"
         subtitle="Inside our rigorous multi-stage inspection system designed to ensure every brick leaving Samruddhi Enterprises meets strict dimensional, compressive, and durability benchmarks."
         breadcrumb={[{ label: 'Quality Assurance' }]}
         highlightWord="Quality Assurance"
-        bgImage="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1600&q=80"
+        bgImage="/images/village-curing-yard.jpg"
       />
 
       {/* 2. QUALITY PHILOSOPHY OVERVIEW */}
@@ -96,7 +103,7 @@ export default function QualityAssurance({ onOpenQuote }) {
               <div className="about-frame max-w-lg mx-auto">
                 <div className="relative rounded-2xl overflow-hidden shadow-premium border border-brand-line">
                   <img
-                    src="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1000&q=80"
+                    src="/images/plant-setup.jpg"
                     alt="Laboratory compressive test measurement"
                     className="w-full h-[400px] object-cover"
                   />

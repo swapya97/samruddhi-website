@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
+import SEOHead from '../components/SEOHead';
 import { businessConfig } from '../data/businessInfo';
 
 export default function Products({ onOpenQuote }) {
@@ -14,14 +15,20 @@ export default function Products({ onOpenQuote }) {
 
   return (
     <div className="overflow-hidden">
+      <SEOHead
+        path="/products"
+        title="Fly Ash Bricks Sizes & Specifications | Chandrapur District"
+        description="Explore 9x4x3 modular and 9x6x3 commercial load-bearing Fly Ash Bricks manufactured at MIDC Chandrapur for construction sites across Chandrapur District."
+        keywords="9x4x3 Fly Ash Bricks Chandrapur, 9x6x3 Jumbo Fly Ash Bricks Chandrapur District, Fly Ash Brick Price Chandrapur"
+      />
       {/* 1. HERO */}
       <PageHero
         kicker="Product Catalog"
-        title="Our Fly Ash Bricks Range"
+        title="Fly Ash Bricks Range in Chandrapur"
         subtitle="Precision-formed, hydraulically compacted Fly Ash Bricks designed for superior load-bearing strength, sharp corners, and economical masonry construction."
         breadcrumb={[{ label: 'Products' }]}
         highlightWord="Fly Ash Bricks"
-        bgImage="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=1600&q=80"
+        bgImage="/images/village-bricks-closeup.jpg"
       />
 
       {/* 2. PRODUCT SHOWCASE & CONFIGURATOR */}
@@ -33,94 +40,105 @@ export default function Products({ onOpenQuote }) {
             subtitle="Explore our machine-moulded brick profiles designed for multi-storey residential frames, commercial partitions, and heavy-duty perimeter walls."
           />
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="space-y-6">
             {businessConfig.products.map((prod) => (
               <motion.div
                 key={prod.id}
-                initial={{ opacity: 0, y: 25 }}
+                initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5 }}
-                className={`rounded-2xl border transition-all duration-300 flex flex-col justify-between overflow-hidden ${
+                transition={{ duration: 0.45 }}
+                className={`rounded-2xl border transition-all duration-300 overflow-hidden grid grid-cols-1 lg:grid-cols-12 ${
                   prod.featured 
-                    ? 'border-brand-gold/60 shadow-premium bg-gradient-to-b from-amber-50/30 to-white' 
+                    ? 'border-brand-gold/60 shadow-premium bg-gradient-to-r from-white to-brand-goldTint/30' 
                     : 'border-brand-line shadow-card bg-white'
                 }`}
               >
-                <div>
-                  <div className="relative h-60 overflow-hidden">
-                    <img
-                      src={prod.image}
-                      alt={prod.name}
-                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-                    />
-                    <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-navy/90 text-brand-gold font-mono text-xs font-bold backdrop-blur-sm border border-brand-gold/30">
-                      {prod.sizeInches}
-                    </div>
-                    {prod.featured && (
-                      <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-brand-gold text-brand-navy font-bold text-xs shadow">
-                        Popular Choice
-                      </div>
-                    )}
+                {/* Left: Wide Image Panel */}
+                <div className="relative lg:col-span-4 h-56 lg:h-auto min-h-[230px] overflow-hidden bg-brand-navyDeep">
+                  <img
+                    src={prod.image}
+                    alt={prod.name}
+                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-navyDeep/50 via-transparent to-brand-navyDeep/25 pointer-events-none" />
+                  <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-navyDeep/90 text-brand-gold font-mono text-xs font-bold backdrop-blur-sm border border-brand-gold/40">
+                    {prod.sizeInches}
                   </div>
-
-                  <div className="p-6 sm:p-8">
-                    <span className="text-[11px] font-mono uppercase tracking-widest text-brand-goldInk font-semibold block mb-1">
-                      {prod.sizeMm}
-                    </span>
-                    <h3 className="text-xl sm:text-2xl font-bold text-brand-navy font-display mb-3">
-                      {prod.name}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-brand-text leading-relaxed mb-6 font-light">
-                      {prod.bestFor}
-                    </p>
-
-                    {/* Technical Specification Matrix */}
-                    <div className="space-y-2 p-4 rounded-xl bg-brand-lightBg border border-brand-line text-xs font-mono mb-6">
-                      <div className="flex justify-between py-1 border-b border-brand-line/60">
-                        <span className="text-brand-muted">Compressive Class:</span>
-                        <span className="font-bold text-brand-navy">{prod.compressiveStrength}</span>
-                      </div>
-                      <div className="flex justify-between py-1 border-b border-brand-line/60">
-                        <span className="text-brand-muted">Water Absorption:</span>
-                        <span className="font-bold text-brand-navy">{prod.waterAbsorption}</span>
-                      </div>
-                      <div className="flex justify-between py-1 border-b border-brand-line/60">
-                        <span className="text-brand-muted">Density Profile:</span>
-                        <span className="font-bold text-brand-navy">{prod.density}</span>
-                      </div>
-                      <div className="flex justify-between py-1">
-                        <span className="text-brand-muted">Color Tone:</span>
-                        <span className="font-bold text-brand-navy">{prod.color}</span>
-                      </div>
+                  {prod.featured && (
+                    <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-brand-gold text-brand-navy font-bold text-xs shadow">
+                      Popular Choice
                     </div>
-
-                    {/* Key Advantages */}
-                    <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy mb-2">
-                      Key Technical Strengths:
-                    </h4>
-                    <ul className="space-y-1.5 mb-2">
-                      {prod.advantages.map((adv, aIdx) => (
-                        <li key={aIdx} className="flex items-start gap-2 text-xs text-brand-text">
-                          <CheckCircle className="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" />
-                          <span>{adv}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                  )}
                 </div>
 
-                <div className="p-6 sm:p-8 pt-0 space-y-2">
-                  <button
-                    onClick={onOpenQuote}
-                    className="w-full py-3 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm text-center shadow-md transition-all flex items-center justify-center gap-2"
-                  >
-                    <span>Request Quotation</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </button>
-                  <p className="text-[11px] text-center text-brand-muted">
-                    *Batch delivery pricing varies by project transit distance.
-                  </p>
+                {/* Right: Wide Content Panel */}
+                <div className="lg:col-span-8 p-6 sm:p-7 flex flex-col justify-between gap-4">
+                  <div>
+                    <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                      <span className="inline-block px-2.5 py-0.5 rounded bg-brand-goldTint text-brand-goldInk text-[11px] font-mono uppercase tracking-widest font-bold border border-brand-gold/25">
+                        {prod.sizeMm}
+                      </span>
+                    </div>
+                    <h3 className="text-xl sm:text-2xl font-bold text-brand-navy font-display mb-1.5">
+                      {prod.name}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-brand-text leading-relaxed font-light">
+                      {prod.bestFor}
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-start">
+                    {/* Technical Specification Matrix */}
+                    <div className="space-y-1.5 p-3.5 rounded-xl bg-brand-goldTint/40 border border-brand-gold/25 text-xs font-mono">
+                      <div className="flex justify-between gap-2 py-1 border-b border-brand-gold/15">
+                        <span className="text-brand-muted">Compressive:</span>
+                        <span className="font-bold text-brand-navy text-right">{prod.compressiveStrength}</span>
+                      </div>
+                      <div className="flex justify-between gap-2 py-1 border-b border-brand-gold/15">
+                        <span className="text-brand-muted">Water Absorption:</span>
+                        <span className="font-bold text-brand-navy text-right">{prod.waterAbsorption}</span>
+                      </div>
+                      <div className="flex justify-between gap-2 py-1 border-b border-brand-gold/15">
+                        <span className="text-brand-muted">Density:</span>
+                        <span className="font-bold text-brand-navy text-right">{prod.density}</span>
+                      </div>
+                      <div className="flex justify-between gap-2 py-1">
+                        <span className="text-brand-muted">Color Tone:</span>
+                        <span className="font-bold text-brand-navy text-right">{prod.color}</span>
+                      </div>
+                    </div>
+
+                    {/* Key Advantages + CTA */}
+                    <div className="flex flex-col justify-between h-full gap-4">
+                      <div>
+                        <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy mb-2">
+                          Key Technical Strengths:
+                        </h4>
+                        <ul className="space-y-1.5">
+                          {prod.advantages.map((adv, aIdx) => (
+                            <li key={aIdx} className="flex items-start gap-2 text-xs text-brand-text">
+                              <CheckCircle className="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" />
+                              <span>{adv}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-2.5">
+                        <button
+                          onClick={onOpenQuote}
+                          className="px-6 py-2.5 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 shrink-0"
+                        >
+                          <span>Request Quotation</span>
+                          <ArrowRight className="w-4 h-4" />
+                        </button>
+                        <p className="text-[11px] text-brand-muted">
+                          *Batch delivery pricing varies by transit distance.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </motion.div>
             ))}
@@ -137,34 +155,46 @@ export default function Products({ onOpenQuote }) {
             subtitle="Understand the structural, financial, and environmental superiority of machine-moulded fly ash bricks."
           />
 
-          <div className="bg-white rounded-2xl border border-brand-line shadow-card overflow-hidden">
+          <div className="bg-white rounded-3xl border border-brand-line shadow-premium overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
-                  <tr className="bg-brand-navy text-white text-xs font-mono uppercase tracking-wider">
-                    <th className="p-4 sm:p-5">Engineering Parameter</th>
-                    <th className="p-4 sm:p-5 bg-brand-navyCard text-brand-gold">
-                      Samruddhi Fly Ash Bricks (Machine-Moulded)
+                  <tr className="bg-brand-navyDeep text-white text-xs font-mono uppercase tracking-wider border-b-2 border-brand-gold">
+                    <th className="p-5 sm:p-6 w-1/4 text-slate-300">Engineering Parameter</th>
+                    <th className="p-5 sm:p-6 bg-brand-navyCard text-white border-x border-brand-gold/30">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="text-brand-gold font-bold">Samruddhi Fly Ash Bricks</span>
+                        <span className="px-2 py-0.5 rounded-full bg-brand-gold text-brand-navy text-[10px] font-bold">
+                          Recommended
+                        </span>
+                      </div>
                     </th>
-                    <th className="p-4 sm:p-5 text-slate-300">
+                    <th className="p-5 sm:p-6 text-slate-400">
                       Conventional Kiln Clay Bricks
                     </th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-brand-line text-xs sm:text-sm">
                   {businessConfig.comparisonData.map((row, idx) => (
-                    <tr key={idx} className="hover:bg-amber-50/20 transition-colors">
-                      <td className="p-4 sm:p-5 font-semibold text-brand-navy font-display">
+                    <tr key={idx} className="hover:bg-brand-lightBg/80 transition-colors">
+                      <td className="p-4 sm:p-5 font-bold text-brand-navy font-display bg-brand-lightBg/50">
                         {row.parameter}
                       </td>
-                      <td className="p-4 sm:p-5 bg-brand-goldTint/20 font-medium text-brand-navy">
-                        <div className="flex items-start gap-2">
-                          <CheckCircle className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
+                      <td className="p-4 sm:p-5 bg-brand-goldTint/45 border-x border-brand-gold/20 font-medium text-brand-navy">
+                        <div className="flex items-start gap-2.5">
+                          <span className="w-5 h-5 rounded-full bg-brand-gold text-brand-navy flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                            <CheckCircle className="w-3.5 h-3.5" />
+                          </span>
                           <span>{row.flyAsh}</span>
                         </div>
                       </td>
                       <td className="p-4 sm:p-5 text-brand-muted">
-                        {row.clayBrick}
+                        <div className="flex items-start gap-2.5">
+                          <span className="w-5 h-5 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center flex-shrink-0 mt-0.5 text-[11px] font-bold">
+                            —
+                          </span>
+                          <span>{row.clayBrick}</span>
+                        </div>
                       </td>
                     </tr>
                   ))}
@@ -172,11 +202,11 @@ export default function Products({ onOpenQuote }) {
               </table>
             </div>
 
-            <div className="p-4 bg-brand-navyDeep text-white text-xs font-mono flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div className="px-6 py-4 bg-brand-navyDeep text-slate-300 text-xs font-mono flex flex-col sm:flex-row items-center justify-between gap-3">
               <span>*Standard comparative benchmarks based on IS:12894 and common site observations.</span>
               <button
                 onClick={onOpenQuote}
-                className="px-4 py-1.5 rounded-lg bg-brand-gold text-brand-navy font-bold text-xs uppercase"
+                className="px-5 py-2 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-xs uppercase tracking-wider shadow-md transition-all shrink-0"
               >
                 Estimate Cost Savings
               </button>
@@ -188,7 +218,7 @@ export default function Products({ onOpenQuote }) {
       {/* 4. CONFIGURABLE SPECIFICATIONS & PACKAGING DISCLAIMER */}
       <section className="py-16 bg-white border-t border-brand-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="p-6 sm:p-8 rounded-2xl bg-amber-50/50 border border-brand-gold/40 flex flex-col sm:flex-row items-start gap-5">
+          <div className="p-6 sm:p-8 rounded-2xl bg-brand-goldTint/60 border border-brand-gold/40 flex flex-col sm:flex-row items-start gap-5">
             <ShieldCheck className="w-8 h-8 text-brand-gold flex-shrink-0 mt-1" />
             <div className="space-y-2">
               <h4 className="text-lg font-bold text-brand-navy font-display">

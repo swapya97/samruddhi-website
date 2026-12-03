@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
+import SEOHead from '../components/SEOHead';
 import { galleryItems, galleryCategories } from '../data/galleryData';
 
 export default function Gallery({ onOpenQuote }) {
@@ -39,14 +40,20 @@ export default function Gallery({ onOpenQuote }) {
 
   return (
     <div className="overflow-hidden">
+      <SEOHead
+        path="/gallery"
+        title="Plant & Brick Gallery | Samruddhi Enterprises MIDC Chandrapur"
+        description="View photos of Samruddhi Enterprises Fly Ash Brick plant at MIDC Chandrapur, hydraulic press line, curing bays, and construction sites in Chandrapur District."
+        keywords="Samruddhi Enterprises Gallery, Fly Ash Brick Plant Photos Chandrapur, Brick Manufacturing Yard Chandrapur District"
+      />
       {/* 1. HERO */}
       <PageHero
         kicker="Visual Showcase"
-        title="Manufacturing & Facility Gallery"
+        title="Plant & Brick Gallery — Chandrapur"
         subtitle="Explore high-resolution photography capturing our brick manufacturing facilities, raw material stockpiles, high-pressure hydraulic presses, cured bricks, and on-site construction applications."
         breadcrumb={[{ label: 'Gallery' }]}
         highlightWord="Gallery"
-        bgImage="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=1600&q=80"
+        bgImage="/images/brick-construction.jpg"
       />
 
       {/* 2. GALLERY GRID SECTION */}
@@ -96,7 +103,7 @@ export default function Gallery({ onOpenQuote }) {
                   <div className="absolute inset-0 bg-gradient-to-t from-brand-navyDeep/90 via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                   {/* Category Pill */}
-                  <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-navy/80 text-brand-gold font-mono text-[11px] font-semibold backdrop-blur-sm border border-brand-gold/30">
+                  <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-navyDeep/85 text-white font-mono text-[11px] font-semibold backdrop-blur-sm border border-brand-gold/40">
                     {item.categoryLabel}
                   </div>
 

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, Layers, X, Phone, Mail, MapPin } from 'lucide-react';
+import { ArrowRight, X, Phone, Mail, MapPin } from 'lucide-react';
 import { businessConfig } from '../data/businessInfo';
 
 export default function Header({ onOpenQuote }) {
@@ -61,15 +61,19 @@ export default function Header({ onOpenQuote }) {
             ? 'min-h-[105px] sm:min-h-[114px] py-4.5 sm:py-5 shadow-[0_16px_50px_rgba(0,0,0,0.8)]'
             : 'min-h-[120px] sm:min-h-[130px] py-6 sm:py-7 shadow-xl'
         } flex items-center`}
-        style={{ backgroundColor: '#020b27' }}
+        style={{ backgroundColor: '#13171a' }}
       >
         <div className="max-w-[1440px] mx-auto px-6 sm:px-8 xl:px-10 w-full">
           <div className="flex items-center justify-between gap-4 xl:gap-6 flex-nowrap">
             
             {/* BRAND LOGO */}
             <Link to="/" className="flex items-center gap-3 sm:gap-3.5 group shrink-0">
-              <div className="w-12 h-12 sm:w-13 sm:h-13 rounded-2xl bg-gradient-to-br from-brand-gold to-brand-goldHover flex items-center justify-center shadow-[0_0_20px_rgba(235,173,33,0.4)] group-hover:scale-105 transition-transform duration-200 shrink-0">
-                <Layers className="w-7 h-7 text-brand-navy" />
+              <div className="h-16 sm:h-20 w-24 sm:w-32 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-[0_0_20px_rgba(86,184,28,0.35)] group-hover:scale-105 transition-transform duration-200 shrink-0 overflow-hidden">
+                <img
+                  src="/images/logo2.png"
+                  alt="Samruddhi Enterprises Logo"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div>
                 <span className="block text-xl sm:text-2xl font-black font-display tracking-tight text-white group-hover:text-brand-gold transition-colors leading-none whitespace-nowrap">
@@ -101,7 +105,7 @@ export default function Header({ onOpenQuote }) {
                       {isActive && (
                         <motion.span
                           layoutId="navActiveIndicator"
-                          className="absolute -bottom-1.5 left-2.5 right-2.5 h-0.5 bg-brand-gold rounded-full shadow-[0_0_10px_#ebad21]"
+                          className="absolute -bottom-1.5 left-2.5 right-2.5 h-0.5 bg-brand-gold rounded-full shadow-[0_0_10px_#56b81c]"
                           transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                         />
                       )}
@@ -117,7 +121,7 @@ export default function Header({ onOpenQuote }) {
               {/* Primary CTA: Request a Quote (Clean Rounded Pill) */}
               <button
                 onClick={onOpenQuote}
-                className="px-6 py-3 sm:py-3.5 rounded-2xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-xs uppercase tracking-wider font-mono shadow-sm hover:shadow-[0_0_22px_rgba(235,173,33,0.5)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
+                className="px-6 py-3 sm:py-3.5 rounded-2xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-xs uppercase tracking-wider font-mono shadow-sm hover:shadow-[0_0_22px_rgba(86,184,28,0.5)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <span className="whitespace-nowrap font-bold">Request a Quote</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />
@@ -158,8 +162,12 @@ export default function Header({ onOpenQuote }) {
             {/* Overlay Header */}
             <div className="flex items-center justify-between border-b border-white/15 pb-6">
               <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-lg bg-brand-gold flex items-center justify-center">
-                  <Layers className="w-5 h-5 text-brand-navy" />
+                <div className="h-14 w-24 rounded-xl bg-white p-1 flex items-center justify-center overflow-hidden">
+                  <img
+                    src="/images/logo2.png"
+                    alt="Samruddhi Enterprises Logo"
+                    className="w-full h-full object-contain"
+                  />
                 </div>
                 <div>
                   <span className="font-mono text-xs text-brand-gold uppercase tracking-widest font-bold">
@@ -226,8 +234,8 @@ export default function Header({ onOpenQuote }) {
                       setIsIndexOpen(false);
                       onOpenQuote();
                     }}
+                    >
                     className="w-full text-left group py-3.5 sm:py-5 flex flex-col sm:flex-row sm:items-baseline justify-between transition-all text-brand-gold hover:text-brand-goldHover"
-                  >
                     <div className="flex items-baseline gap-4 sm:gap-6">
                       <span className="font-mono text-xs sm:text-sm text-brand-gold font-bold tracking-widest">
                         08
@@ -236,7 +244,7 @@ export default function Header({ onOpenQuote }) {
                         Request a Formal Quote & Estimation
                       </span>
                     </div>
-                    <span className="text-xs font-mono text-amber-200/80 mt-1 sm:mt-0 pl-8 sm:pl-0">
+                    <span className="text-xs font-mono text-lime-200/80 mt-1 sm:mt-0 pl-8 sm:pl-0">
                       Interactive Brick Quantity Calculator & WhatsApp Dispatch
                     </span>
                   </button>

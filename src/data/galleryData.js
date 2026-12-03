@@ -7,7 +7,7 @@ export const galleryItems = [
     category: "finished-products",
     categoryLabel: "Finished Bricks",
     desc: "Cured high-strength Fly Ash Bricks arranged in uniform stacks ready for logistics loading.",
-    image: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/village-bricks-closeup.jpg",
     featured: true
   },
   {
@@ -16,7 +16,7 @@ export const galleryItems = [
     category: "manufacturing",
     categoryLabel: "Manufacturing",
     desc: "High-tonnage hydraulic machine delivering uniform compaction pressure to green-state bricks.",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/plant-setup.jpg",
     featured: true
   },
   {
@@ -25,7 +25,7 @@ export const galleryItems = [
     category: "factory",
     categoryLabel: "Factory Facility",
     desc: "Overview of the mixing plant and automated raw material conveyance systems.",
-    image: "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/village-batching-mixer.jpg",
     featured: true
   },
   {
@@ -34,7 +34,7 @@ export const galleryItems = [
     category: "raw-materials",
     categoryLabel: "Raw Materials",
     desc: "Fly ash storage silos and quarry stone dust stockpiles with moisture verification.",
-    image: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/village-raw-materials.jpg",
     featured: false
   },
   {
@@ -43,7 +43,7 @@ export const galleryItems = [
     category: "manufacturing",
     categoryLabel: "Manufacturing",
     desc: "Rigorous laboratory testing for compressive load tolerance and zero fissuring.",
-    image: "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/village-bricks-closeup.jpg",
     featured: false
   },
   {
@@ -52,7 +52,7 @@ export const galleryItems = [
     category: "applications",
     categoryLabel: "Construction Sites",
     desc: "Smooth masonry masonry walls constructed with Samruddhi Fly Ash Bricks.",
-    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/brick-construction.jpg",
     featured: true
   },
   {
@@ -61,7 +61,7 @@ export const galleryItems = [
     category: "applications",
     categoryLabel: "Construction Sites",
     desc: "Heavy-duty perimeter walling delivering thermal resistance and lasting durability.",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/plant-setup.jpg",
     featured: false
   },
   {
@@ -70,7 +70,7 @@ export const galleryItems = [
     category: "dispatch",
     categoryLabel: "Stacking & Dispatch",
     desc: "Secured palletized handling ensuring less than 1% damage during transport transit.",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/village-dispatch-truck.jpg",
     featured: true
   },
   {
@@ -79,7 +79,7 @@ export const galleryItems = [
     category: "applications",
     categoryLabel: "Construction Sites",
     desc: "Consistent brick surfaces allowing thin-coat jointing and reduced plaster cost.",
-    image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/brick-construction.jpg",
     featured: false
   },
   {
@@ -88,7 +88,7 @@ export const galleryItems = [
     category: "manufacturing",
     categoryLabel: "Manufacturing",
     desc: "Controlled water misting curing bays maintaining peak hydration over 14 to 21 days.",
-    image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/village-curing-yard.jpg",
     featured: false
   },
   {
@@ -97,7 +97,7 @@ export const galleryItems = [
     category: "finished-products",
     categoryLabel: "Finished Bricks",
     desc: "Macro view showing uniform surface density, sharp edges, and zero honeycomb voids.",
-    image: "https://images.unsplash.com/photo-1584463699042-3375836a6e2e?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/brick-construction.jpg",
     featured: true
   },
   {
@@ -106,7 +106,7 @@ export const galleryItems = [
     category: "dispatch",
     categoryLabel: "Stacking & Dispatch",
     desc: "Reliable commercial vehicle fleet dispatched directly to residential and infrastructure projects.",
-    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/village-dispatch-truck.jpg",
     featured: false
   }
 ];

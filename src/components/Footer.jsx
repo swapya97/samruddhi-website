@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Layers, Phone, Mail, MapPin, MessageSquare, ArrowUp, ShieldCheck, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin, MessageSquare, ArrowUp, ShieldCheck, Clock } from 'lucide-react';
 import { businessConfig } from '../data/businessInfo';
 
 export default function Footer({ onOpenQuote }) {
@@ -14,22 +14,22 @@ export default function Footer({ onOpenQuote }) {
       <div className="absolute top-0 right-0 w-96 h-96 bg-brand-gold/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-brand-navyCard/30 rounded-full blur-3xl pointer-events-none" />
 
-      {/* TOP CALLOUT BAR (Finnect style impact banner) */}
-      <div className="border-b border-white/10 bg-brand-navy/60 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      {/* TOP CALLOUT BAR */}
+      <div className="border-t border-b border-brand-line bg-white text-brand-navy">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="text-center md:text-left">
-              <span className="inline-block text-xs font-mono uppercase tracking-widest text-brand-gold mb-1">
+              <span className="inline-block text-xs font-mono uppercase tracking-widest text-brand-goldInk font-bold mb-1.5">
                 Commercial Inquiries & Bulk Supply
               </span>
-              <h3 className="text-2xl sm:text-3xl font-bold font-display text-white">
-                Supplying High-Strength Fly Ash Bricks Across India<span className="dot">.</span>
+              <h3 className="text-2xl sm:text-3xl font-bold font-display text-brand-navy">
+                Supplying Fly Ash Bricks Across Chandrapur District<span className="dot">.</span>
               </h3>
             </div>
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
               <button
                 onClick={onOpenQuote}
-                className="px-6 py-3 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm tracking-wide shadow-lg hover:shadow-brand-gold/20 transition-all flex items-center gap-2"
+                className="px-6 py-3 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm tracking-wide shadow-lg hover:shadow-brand-gold/20 transition-all flex items-center gap-2 whitespace-nowrap shrink-0"
               >
                 <span>Request Commercial Quote</span>
               </button>
@@ -37,9 +37,9 @@ export default function Footer({ onOpenQuote }) {
                 href={`https://wa.me/${businessConfig.contact.whatsappNumber}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition-all flex items-center gap-2"
+                className="px-5 py-3 rounded-xl bg-white hover:bg-brand-goldTint border-2 border-brand-gold text-brand-navy font-bold text-sm transition-all flex items-center gap-2 shadow-sm whitespace-nowrap shrink-0"
               >
-                <MessageSquare className="w-4 h-4" />
+                <MessageSquare className="w-4 h-4 text-brand-gold" />
                 <span>WhatsApp Desk</span>
               </a>
             </div>
@@ -48,13 +48,17 @@ export default function Footer({ onOpenQuote }) {
       </div>
 
       {/* MAIN FOOTER CONTENT */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-10 xl:gap-12">
           {/* COLUMN 1 & 2: COMPANY INTRODUCTION */}
-          <div className="lg:col-span-2 space-y-4">
+          <div className="lg:col-span-4 space-y-5">
             <Link to="/" className="inline-flex items-center gap-3 group">
-              <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-gold to-brand-goldHover flex items-center justify-center shadow-md">
-                <Layers className="w-6 h-6 text-brand-navy" />
+              <div className="w-24 h-16 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-md overflow-hidden shrink-0">
+                <img
+                  src="/images/logo2.png"
+                  alt="Samruddhi Enterprises Logo"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div>
                 <span className="block text-xl font-extrabold font-display tracking-tight text-white group-hover:text-brand-gold transition-colors">
@@ -87,7 +91,7 @@ export default function Footer({ onOpenQuote }) {
           </div>
 
           {/* COLUMN 3: QUICK NAVIGATION */}
-          <div>
+          <div className="lg:col-span-2 lg:col-start-6">
             <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-brand-gold mb-4">
               Quick Links
             </h4>
@@ -117,7 +121,7 @@ export default function Footer({ onOpenQuote }) {
           </div>
 
           {/* COLUMN 4: PRODUCTS & APPLICATIONS */}
-          <div>
+          <div className="lg:col-span-2">
             <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-brand-gold mb-4">
               Products & Sectors
             </h4>
@@ -144,7 +148,7 @@ export default function Footer({ onOpenQuote }) {
           </div>
 
           {/* COLUMN 5: FACTORY CONTACT */}
-          <div>
+          <div className="lg:col-span-3">
             <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-brand-gold mb-4">
               Plant & Inquiries
             </h4>
@@ -186,8 +190,20 @@ export default function Footer({ onOpenQuote }) {
           </div>
         </div>
 
+        {/* LOCAL SEO & GEO SERVICE AREAS STRIP */}
+        <div className="mt-12 pt-6 border-t border-white/10">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <span className="text-[11px] font-mono uppercase tracking-wider text-brand-gold font-semibold shrink-0">
+              Direct Plant Dispatch Across Chandrapur District:
+            </span>
+            <p className="text-xs text-slate-400 leading-relaxed">
+              Chandrapur • Ballarpur • Warora • Bhadravati • Rajura • Mul • Bramhapuri • Chimur • Nagbhid • Sindewahi • Korpana • Gondpipri
+            </p>
+          </div>
+        </div>
+
         {/* BOTTOM COPYRIGHT & LEGAL NOTICE */}
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div className="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <p>
             © {new Date().getFullYear()} <strong className="text-white">SAMRUDDHI ENTERPRISES</strong>. All rights reserved. Precision Fly Ash Bricks Manufacturing.
           </p>
