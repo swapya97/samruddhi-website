@@ -64,7 +64,7 @@ export default function FlyingBricksCanvas({ scrollProgress = 0 }) {
 
     for (let i = 0; i < brickCount; i++) {
       const angle = (i / brickCount) * Math.PI * 2 + Math.random() * 0.4;
-      const radius = 100 + Math.random() * (width * 0.52);
+      const radius = 60 + Math.random() * (width * 0.32);
       const initialZ = 60 + Math.random() * 850;
 
       bricks.push({
@@ -99,8 +99,8 @@ export default function FlyingBricksCanvas({ scrollProgress = 0 }) {
     };
 
     const fov = 480;
-    const centerX = width * 0.52;
-    const centerY = height * 0.48;
+    const centerX = width * 0.5;
+    const centerY = height * 0.5;
 
     let time = 0;
 

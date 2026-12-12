@@ -143,11 +143,10 @@ export default function Home({ onOpenQuote }) {
           ======================================================== */}
       <section 
         ref={heroTrackRef}
-        className="relative bg-brand-navyDeep"
-        style={{ height: '300vh' }}
+        className="relative bg-brand-navyDeep min-h-screen lg:h-[300vh]"
       >
-        {/* Pinned Viewport Container (Finnect Sticky Hero) */}
-        <div className="sticky top-0 h-screen w-full overflow-hidden flex flex-col justify-between pt-28 sm:pt-32 pb-3 sm:pb-4 bg-brand-navyDeep">
+        {/* Pinned Viewport Container (Finnect Sticky Hero on Desktop, Natural Flow on Mobile) */}
+        <div className="lg:sticky lg:top-0 min-h-screen lg:h-screen w-full overflow-x-hidden lg:overflow-hidden flex flex-col justify-between pt-28 sm:pt-32 pb-6 sm:pb-8 lg:pb-4 bg-brand-navyDeep">
           {/* Authentic Samruddhi Enterprises Modern Plant & Production Line Background Image */}
           <img
             src="/images/plant-setup.jpg"

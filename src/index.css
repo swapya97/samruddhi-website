@@ -17,6 +17,11 @@
   --tg-line: #e4e7e5;
 }
 
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
