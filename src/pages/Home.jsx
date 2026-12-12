@@ -143,10 +143,10 @@ export default function Home({ onOpenQuote }) {
           ======================================================== */}
       <section 
         ref={heroTrackRef}
-        className="relative bg-brand-navyDeep min-h-screen lg:h-[300vh]"
+        className="relative bg-brand-navyDeep h-[280vh] lg:h-[300vh]"
       >
-        {/* Pinned Viewport Container (Finnect Sticky Hero on Desktop, Natural Flow on Mobile) */}
-        <div className="lg:sticky lg:top-0 min-h-screen lg:h-screen w-full overflow-x-hidden lg:overflow-hidden flex flex-col justify-between pt-28 sm:pt-32 pb-6 sm:pb-8 lg:pb-4 bg-brand-navyDeep">
+        {/* Pinned Viewport Container (Finnect Sticky Hero on Mobile & Desktop) */}
+        <div className="sticky top-0 h-screen w-full overflow-hidden flex flex-col justify-between pt-24 sm:pt-28 lg:pt-32 pb-3 sm:pb-4 bg-brand-navyDeep">
           {/* Authentic Samruddhi Enterprises Modern Plant & Production Line Background Image */}
           <img
             src="/images/plant-setup.jpg"
@@ -162,8 +162,10 @@ export default function Home({ onOpenQuote }) {
             }}
           />
 
-          {/* 3D Flying / Swirling Bricks Animation Canvas (Finnect-style vortex storm) */}
-          <FlyingBricksCanvas scrollProgress={scrollProgress} />
+          {/* 3D Flying / Swirling Bricks Animation Canvas (Desktop/Tablet) */}
+          <div className="hidden md:block absolute inset-0 pointer-events-none z-[2]">
+            <FlyingBricksCanvas scrollProgress={scrollProgress} />
+          </div>
 
           {/* Finnect-inspired Floating Stage Rail on the right edge */}
           <div className="hidden xl:flex flex-col items-end absolute right-8 top-1/2 -translate-y-1/2 z-20 font-mono text-[11px]">
@@ -286,8 +288,8 @@ export default function Home({ onOpenQuote }) {
               </div>
             </div>
 
-            {/* HERO LOGO EMBLEM CARD (Triistic Signature Floating Card with Live Stage Sync) */}
-            <div className="lg:col-span-5 flex justify-center">
+            {/* HERO LOGO EMBLEM CARD (Desktop Floating Card with Live Stage Sync) */}
+            <div className="hidden lg:flex lg:col-span-5 justify-center">
               <div 
                 className="w-full max-w-[340px] sm:max-w-[360px] bg-white rounded-2xl p-5 sm:p-6 text-center relative z-10 transition-all duration-300 shadow-[0_0_0_6px_rgba(255,255,255,0.15),0_0_0_9px_rgba(86,184,28,0.85),0_25px_60px_rgba(19,23,26,0.55)]"
               >
