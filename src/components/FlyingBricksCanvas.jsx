@@ -113,10 +113,9 @@ export default function FlyingBricksCanvas({ scrollProgress = 0 }) {
       const mouseOffsetX = (mouse.x - width / 2) * 0.08;
       const mouseOffsetY = (mouse.y - height / 2) * 0.08;
 
-      // Scroll offset factor: Bricks fly forward & swirl based directly on scroll progress!
+      // Scroll offset factor: Bricks move forward & backward strictly based on scroll progress (no rolling/swirling)
       const currentScroll = scrollRef.current; // 0.0 to 1.0
       const scrollZOffset = currentScroll * 1200;
-      const scrollAngleOffset = currentScroll * Math.PI * 3.5;
 
       ctx.clearRect(0, 0, width, height);
 
@@ -125,17 +124,18 @@ export default function FlyingBricksCanvas({ scrollProgress = 0 }) {
       for (let i = 0; i < bricks.length; i++) {
         const b = bricks[i];
 
-        // Ambient movement + Scroll-driven 3D surge
-        const dynamicAngle = b.baseAngle + (time * b.swirlSpeed * 10) + scrollAngleOffset;
-        const dynamicRadius = b.baseRadius + (currentScroll * 150);
+        // Steady radial position (no swirling)
+        const dynamicAngle = b.baseAngle;
+        const dynamicRadius = b.baseRadius + (currentScroll * 120);
         
-        // Z position wraps continuously as user scrolls or time moves
-        let dynamicZ = (b.baseZ - (time * b.driftSpeed * 40) - scrollZOffset) % 950;
+        // Z position moves forward/backward as user scrolls
+        let dynamicZ = (b.baseZ - scrollZOffset) % 950;
         if (dynamicZ < 50) dynamicZ += 950;
 
-        const rotX = b.baseRotX + (time * b.rotSpeedX * 10) + currentScroll * Math.PI * 2;
-        const rotY = b.baseRotY + (time * b.rotSpeedY * 10) + currentScroll * Math.PI * 2.5;
-        const rotZ = b.baseRotZ + (time * b.rotSpeedZ * 10);
+        // Steady 3D orientation (no rolling)
+        const rotX = b.baseRotX;
+        const rotY = b.baseRotY;
+        const rotZ = b.baseRotZ;
 
         const worldX = Math.cos(dynamicAngle) * dynamicRadius + mouseOffsetX;
         const worldY = Math.sin(dynamicAngle) * (dynamicRadius * 0.58) + mouseOffsetY;
