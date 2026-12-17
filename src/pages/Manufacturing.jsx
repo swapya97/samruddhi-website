@@ -130,7 +130,46 @@ export default function Manufacturing({ onOpenQuote }) {
         bgImage="/images/village-batching-mixer.jpg"
       />
 
-      {/* 2. RAW MATERIALS SECTION */}
+      {/* 2. SERVICES-STYLE 6-CARD RIBBON GRID OVER NAVY BAND (Bricks Theme Services Reference) */}
+      <section className="relative pt-16 pb-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="text-center max-w-2xl mx-auto mb-12">
+            <h2 className="text-3xl sm:text-4xl font-extrabold font-display text-brand-navy uppercase tracking-tight">
+              WHAT WE <span className="text-brand-gold">DO</span>
+            </h2>
+            <p className="mt-2 text-sm text-brand-muted">
+              End-to-end hydraulic brick manufacturing workflow at Plot No. B-1, MIDC, Chandrapur.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            {fullWorkflow.slice(0, 6).map((item) => (
+              <div key={item.step} className="group relative rounded-xl overflow-hidden shadow-xl bg-brand-navy">
+                <div className="h-64 overflow-hidden">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="relative -mt-12 mr-8 bg-brand-gold text-brand-navy p-4 pr-8 gold-ribbon-clip shadow-lg flex items-center gap-3">
+                  <div className="w-9 h-9 rounded bg-brand-navy/10 flex items-center justify-center font-mono font-black text-sm shrink-0">
+                    {item.number}
+                  </div>
+                  <h3 className="text-sm sm:text-base font-extrabold font-display leading-snug">
+                    {item.title}
+                  </h3>
+                </div>
+                <p className="p-5 pt-3 text-xs text-slate-300 leading-relaxed">
+                  {item.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 2B. RAW MATERIALS SECTION */}
       <section className="py-20 bg-white relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading

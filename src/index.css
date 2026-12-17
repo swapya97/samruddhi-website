@@ -3,23 +3,30 @@
 @tailwind utilities;
 
 :root {
-  --tg-gold: #56b81c;
-  --tg-gold-hover: #66cc28;
-  --tg-gold-ink: #2d6a0b;
-  --tg-gold-tint: #eef9e7;
-  --tg-navy: #1e2428;
-  --tg-navy-deep: #13171a;
-  --tg-navy-card: #283036;
-  --tg-ink: #3f464b;
-  --tg-ink-deep: #2f3538;
-  --tg-text: #3f464b;
-  --tg-muted: #646b70;
-  --tg-line: #e4e7e5;
+  --font-family-inter: 'Inter', sans-serif;
+  --tg-gold: #f4b91a;
+  --tg-gold-hover: #fbbf24;
+  --tg-gold-ink: #854d0e;
+  --tg-gold-tint: #fef9c3;
+  --tg-navy: #0c2d62;
+  --tg-navy-deep: #09224a;
+  --tg-navy-card: #12397a;
+  --tg-ink: #334155;
+  --tg-ink-deep: #1e293b;
+  --tg-text: #475569;
+  --tg-muted: #64748b;
+  --tg-line: #e2e8f0;
 }
 
 body {
   overflow-x: clip;
   max-width: 100%;
+  font-family: var(--font-family-inter);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-family-inter);
+  letter-spacing: -0.015em;
 }
 
 /* Custom Scrollbar */
@@ -34,49 +41,25 @@ body {
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #56b81c;
+  background: #f4b91a;
 }
 
-/* Finnect-inspired cursor */
-.cursor-dot {
-  pointer-events: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 8px;
-  height: 8px;
-  background-color: #56b81c;
-  border-radius: 50%;
-  z-index: 9999;
-  transform: translate(-50%, -50%);
-  transition: transform 0.05s ease, opacity 0.2s ease;
+/* Clean Construction Ribbon Clip */
+.gold-ribbon-clip {
+  clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
 }
 
-.cursor-ring {
-  pointer-events: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 36px;
-  height: 36px;
-  border: 1.5px solid rgba(86, 184, 28, 0.6);
-  border-radius: 50%;
-  z-index: 9998;
-  transform: translate(-50%, -50%);
-  transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease, transform 0.15s ease-out;
-}
-
-/* Finnect Title Dot */
+/* Accent Title Dot */
 .dot {
   font-style: normal;
-  color: #56b81c;
+  color: #f4b91a;
   display: inline-block;
   margin-left: 2px;
 }
 
 /* Glassmorphism */
 .glass-nav {
-  background: rgba(19, 23, 26, 0.9);
+  background: rgba(12, 45, 98, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -85,13 +68,13 @@ body {
 .glass-card {
   background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(228, 231, 229, 0.8);
+  border: 1px solid rgba(226, 232, 240, 0.8);
 }
 
 .glass-card-dark {
-  background: rgba(30, 36, 40, 0.72);
+  background: rgba(16, 42, 92, 0.72);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(86, 184, 28, 0.25);
+  border: 1px solid rgba(244, 185, 26, 0.25);
 }
 
 /* Triistic Image Outline Accent */
@@ -105,8 +88,8 @@ body {
   left: -16px;
   width: 140px;
   height: 140px;
-  border-top: 4px solid #56b81c;
-  border-left: 4px solid #56b81c;
+  border-top: 4px solid #f4b91a;
+  border-left: 4px solid #f4b91a;
   z-index: 10;
   pointer-events: none;
 }
@@ -117,8 +100,8 @@ body {
   right: -16px;
   width: 140px;
   height: 140px;
-  border-bottom: 4px solid #56b81c;
-  border-right: 4px solid #56b81c;
+  border-bottom: 4px solid #f4b91a;
+  border-right: 4px solid #f4b91a;
   z-index: 10;
   pointer-events: none;
 }

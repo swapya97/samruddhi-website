@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
-import CustomCursor from './components/CustomCursor';
 import QuoteModal from './components/QuoteModal';
 
 // Pages
@@ -34,9 +33,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-brand-text selection:bg-brand-gold selection:text-brand-navy">
-      {/* Finnect-inspired interactive cursor */}
-      <CustomCursor />
-
       {/* Auto scroll to top on navigation */}
       <ScrollToTop />
 

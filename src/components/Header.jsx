@@ -56,19 +56,38 @@ export default function Header({ onOpenQuote }) {
           SOLID DEEP NAVY HEADER (CALIBRATED TO 110% SCALE AT 100% ZOOM)
           ======================================================== */}
       <header
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 border-b border-white/10 ${
-          isScrolled
-            ? 'min-h-[105px] sm:min-h-[114px] py-4.5 sm:py-5 shadow-[0_16px_50px_rgba(0,0,0,0.8)]'
-            : 'min-h-[120px] sm:min-h-[130px] py-6 sm:py-7 shadow-xl'
-        } flex items-center`}
-        style={{ backgroundColor: '#13171a' }}
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-white border-b border-brand-line ${
+          isScrolled ? 'shadow-lg' : 'shadow-sm'
+        }`}
       >
-        <div className="max-w-[1440px] mx-auto px-3.5 sm:px-8 xl:px-10 w-full">
+        {/* TOP UTILITY BAR (Bricks Construction Theme) */}
+        <div className="bg-brand-navyDeep text-white text-[11px] font-mono border-b border-white/10">
+          <div className="max-w-[1440px] mx-auto px-3.5 sm:px-8 xl:px-10 py-2 flex items-center justify-between gap-4">
+            <div className="flex items-center gap-4 sm:gap-6 truncate">
+              <a href={`tel:${businessConfig.contact.phonePrimary}`} className="flex items-center gap-1.5 hover:text-brand-gold transition-colors whitespace-nowrap">
+                <Phone className="w-3.5 h-3.5 text-brand-gold shrink-0" />
+                <span>{businessConfig.contact.phonePrimary}</span>
+              </a>
+              <a href={`mailto:${businessConfig.contact.email}`} className="hidden sm:flex items-center gap-1.5 hover:text-brand-gold transition-colors whitespace-nowrap">
+                <Mail className="w-3.5 h-3.5 text-brand-gold shrink-0" />
+                <span>{businessConfig.contact.email}</span>
+              </a>
+            </div>
+            <div className="hidden md:flex items-center gap-1.5 text-slate-300 truncate">
+              <MapPin className="w-3.5 h-3.5 text-brand-gold shrink-0" />
+              <span>{businessConfig.contact.location}</span>
+            </div>
+          </div>
+        </div>
+
+        <div className={`max-w-[1440px] mx-auto px-3.5 sm:px-8 xl:px-10 w-full transition-all duration-300 ${
+          isScrolled ? 'py-2.5 sm:py-3' : 'py-3.5 sm:py-4'
+        }`}>
           <div className="flex items-center justify-between gap-2 sm:gap-4 xl:gap-6 flex-nowrap">
             
             {/* BRAND LOGO */}
             <Link to="/" className="flex items-center gap-2 sm:gap-3 group shrink-0">
-              <div className="h-12 sm:h-16 xl:h-20 w-16 sm:w-24 xl:w-28 rounded-xl sm:rounded-2xl bg-white p-1 sm:p-1.5 flex items-center justify-center shadow-[0_0_20px_rgba(86,184,28,0.35)] group-hover:scale-105 transition-transform duration-200 shrink-0 overflow-hidden">
+              <div className="h-12 sm:h-14 xl:h-16 w-16 sm:w-20 xl:w-24 rounded-xl bg-white p-1 flex items-center justify-center border border-brand-line shadow-sm group-hover:scale-105 transition-transform duration-200 shrink-0 overflow-hidden">
                 <img
                   src="/images/logo2.png"
                   alt="Samruddhi Enterprises Logo"
@@ -76,10 +95,10 @@ export default function Header({ onOpenQuote }) {
                 />
               </div>
               <div>
-                <span className="block text-base sm:text-2xl font-black font-display tracking-tight text-white group-hover:text-brand-gold transition-colors leading-none whitespace-nowrap">
+                <span className="block text-base sm:text-xl xl:text-2xl font-black font-display tracking-tight text-brand-navy group-hover:text-brand-gold transition-colors leading-none whitespace-nowrap">
                   SAMRUDDHI<span className="text-brand-gold">.</span>
                 </span>
-                <span className="hidden sm:block text-[10px] font-mono tracking-[0.2em] text-slate-300 uppercase font-semibold mt-1 whitespace-nowrap">
+                <span className="hidden sm:block text-[9.5px] font-mono tracking-[0.18em] text-brand-muted uppercase font-semibold mt-1 whitespace-nowrap">
                   ENTERPRISES • FLY ASH BRICKS
                 </span>
               </div>
@@ -92,10 +111,10 @@ export default function Header({ onOpenQuote }) {
                   key={link.path}
                   to={link.path}
                   className={({ isActive }) =>
-                    `px-2 xl:px-3 py-2.5 text-[12.5px] xl:text-[13.5px] font-semibold transition-all relative whitespace-nowrap shrink-0 flex items-center ${
+                    `px-2 xl:px-3 py-2 text-[12.5px] xl:text-[13.5px] font-semibold transition-all relative whitespace-nowrap shrink-0 flex items-center ${
                       isActive
-                        ? 'text-brand-gold font-bold'
-                        : 'text-slate-200 hover:text-white'
+                        ? 'text-brand-navy font-bold'
+                        : 'text-brand-text hover:text-brand-navy'
                     }`
                   }
                 >
@@ -105,7 +124,7 @@ export default function Header({ onOpenQuote }) {
                       {isActive && (
                         <motion.span
                           layoutId="navActiveIndicator"
-                          className="absolute -bottom-1.5 left-2.5 right-2.5 h-0.5 bg-brand-gold rounded-full shadow-[0_0_10px_#56b81c]"
+                          className="absolute -bottom-1 left-2 right-2 h-0.5 bg-brand-gold rounded-full"
                           transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                         />
                       )}
@@ -115,13 +134,13 @@ export default function Header({ onOpenQuote }) {
               ))}
             </nav>
 
-            {/* ACTION AREA: Rounded Pill CTA matching user's reference screenshot */}
-            <div className="flex items-center gap-3 shrink-0">
+            {/* ACTION AREA */}
+            <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
               
-              {/* Primary CTA: Request a Quote (Clean Rounded Pill) */}
+              {/* Primary CTA: Request a Quote */}
               <button
                 onClick={onOpenQuote}
-                className="px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-[11px] sm:text-xs uppercase tracking-wider font-mono shadow-sm hover:shadow-[0_0_22px_rgba(86,184,28,0.5)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-1.5 sm:gap-2 whitespace-nowrap shrink-0 cursor-pointer"
+                className="px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-[11px] sm:text-xs uppercase tracking-wider font-mono shadow-sm hover:shadow-[0_0_20px_rgba(244,185,26,0.45)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-1.5 sm:gap-2 whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <span className="whitespace-nowrap font-bold sm:hidden">Quote</span>
                 <span className="whitespace-nowrap font-bold hidden sm:inline">Request a Quote</span>
@@ -131,13 +150,13 @@ export default function Header({ onOpenQuote }) {
               {/* Mobile / Tablet Menu Button (Hidden on Desktop) */}
               <button
                 onClick={() => setIsIndexOpen(true)}
-                className="lg:hidden group flex items-center gap-2 px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl border border-white/20 hover:border-brand-gold bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white transition-all text-xs font-mono font-bold tracking-wider cursor-pointer whitespace-nowrap shrink-0"
+                className="lg:hidden group flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-xl border border-brand-line hover:border-brand-gold bg-brand-lightBg text-brand-navy transition-all text-xs font-mono font-bold tracking-wider cursor-pointer whitespace-nowrap shrink-0"
                 aria-label="Open Navigation Directory"
               >
-                <span className="hidden sm:inline whitespace-nowrap">INDEX</span>
+                <span className="hidden sm:inline whitespace-nowrap">MENU</span>
                 <span className="flex flex-col gap-1 items-end w-4 shrink-0">
-                  <span className="w-4 h-0.5 bg-brand-gold rounded-full" />
-                  <span className="w-2.5 h-0.5 bg-white group-hover:w-4 transition-all rounded-full" />
+                  <span className="w-4 h-0.5 bg-brand-navy rounded-full" />
+                  <span className="w-2.5 h-0.5 bg-brand-gold group-hover:w-4 transition-all rounded-full" />
                 </span>
               </button>
             </div>

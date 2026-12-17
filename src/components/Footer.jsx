@@ -14,22 +14,22 @@ export default function Footer({ onOpenQuote }) {
       <div className="absolute top-0 right-0 w-96 h-96 bg-brand-gold/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-brand-navyCard/30 rounded-full blur-3xl pointer-events-none" />
 
-      {/* TOP CALLOUT BAR */}
-      <div className="border-t border-b border-brand-line bg-white text-brand-navy">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      {/* TOP GOLD QUOTATION CALLOUT BAR (Bricks Construction Theme) */}
+      <div className="bg-brand-gold text-brand-navy">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="text-center md:text-left">
-              <span className="inline-block text-xs font-mono uppercase tracking-widest text-brand-goldInk font-bold mb-1.5">
-                Commercial Inquiries & Bulk Supply
+              <span className="inline-block text-xs font-mono uppercase tracking-widest text-brand-navy/80 font-bold mb-1">
+                Get An Easy Quotation • {businessConfig.contact.phonePrimary}
               </span>
-              <h3 className="text-2xl sm:text-3xl font-bold font-display text-brand-navy">
-                Supplying Fly Ash Bricks Across Chandrapur District<span className="dot">.</span>
+              <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-brand-navy">
+                Supplying Fly Ash Bricks Across Chandrapur District.
               </h3>
             </div>
             <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
               <button
                 onClick={onOpenQuote}
-                className="px-6 py-3 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm tracking-wide shadow-lg hover:shadow-brand-gold/20 transition-all flex items-center gap-2 whitespace-nowrap shrink-0"
+                className="px-6 py-3 rounded-xl bg-brand-navy hover:bg-brand-navyCard text-white font-bold text-sm tracking-wide shadow-lg transition-all flex items-center gap-2 whitespace-nowrap shrink-0"
               >
                 <span>Request Commercial Quote</span>
               </button>
@@ -37,9 +37,9 @@ export default function Footer({ onOpenQuote }) {
                 href={`https://wa.me/${businessConfig.contact.whatsappNumber}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-3 rounded-xl bg-white hover:bg-brand-goldTint border-2 border-brand-gold text-brand-navy font-bold text-sm transition-all flex items-center gap-2 shadow-sm whitespace-nowrap shrink-0"
+                className="px-5 py-3 rounded-xl bg-white hover:bg-brand-lightBg text-brand-navy font-bold text-sm transition-all flex items-center gap-2 shadow-sm whitespace-nowrap shrink-0"
               >
-                <MessageSquare className="w-4 h-4 text-brand-gold" />
+                <MessageSquare className="w-4 h-4 text-brand-navy" />
                 <span>WhatsApp Desk</span>
               </a>
             </div>
